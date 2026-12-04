@@ -1,18 +1,14 @@
-# 💫 About Me:
-About Me<br>👋 Hi there! I'm a cross-disciplinary engineer passionate about the convergence of technology, data science, and coding. My journey in engineering has allowed me to explore diverse fields, blending my love for technology and data-driven problem-solving.<br><br>What I Do<br>🌐 As an engineer,I enjoy finding solutions at the intersection of technology and innovation, bridging gaps between disciplines.<br><br>📊 I'm fascinated by data science, exploring data analysis, machine learning, and AI. I enjoy extracting meaningful insights and creating impactful solutions from data.<br><br>Interests<br>🌱Passionate about learning and sharing knowledge in coding, data science, and their real-world applications. Excited by open-source contributions and collaborative projects.<br><br>Let's Connect<br>🚀 I'm here to collaborate, learn, and contribute. Feel free to reach out for discussions, collaborations, or simply to share thoughts on exciting projects or ideas!<br><br>Languages & Tools<br>🛠️ Python, C/C++ , and more.<br><br>Find Me<br>📫 You can also explore more about my work on https://www.linkedin.com/in/meldaelmas/. Looking forward to connecting with the vibrant GitHub community!
+### Industrial Automation, IIoT & Process Simulation
 
+Engineer working at the intersection of industrial automation, process systems, and data-driven monitoring. With an academic background spanning chemical engineering, nano engineering, and digitalization & automation, I focus on bridging physical production processes with PLC control, industrial communication, and simulation.
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/meldaelmas/) 
+#### Core Focus Areas
+- **PLC & Industrial Communication:** Beckhoff TwinCAT (Structured Text), OPC UA, MQTT
+- **Simulation & Modeling:** Siemens Tecnomatix Plant Simulation (SimTalk), process & material flow modeling
+- **Data & Monitoring:** Python (Pandas, NumPy, Scikit-learn, Matplotlib), OEE analysis, anomaly detection & predictive maintenance
+- **Programming & Databases:** Python, C/C++, SQL (MySQL, MS SQL Server)
 
-# 💻 Tech Stack:
-![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![Fortran](https://img.shields.io/badge/Fortran-%23734F96.svg?style=for-the-badge&logo=fortran&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![Google Cloud](https://img.shields.io/badge/GoogleCloud-%234285F4.svg?style=for-the-badge&logo=google-cloud&logoColor=white) ![Anaconda](https://img.shields.io/badge/Anaconda-%2344A833.svg?style=for-the-badge&logo=anaconda&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-%2300000f.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Adobe Acrobat Reader](https://img.shields.io/badge/Adobe%20Acrobat%20Reader-EC1C24.svg?style=for-the-badge&logo=Adobe%20Acrobat%20Reader&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Mel77E&theme=dark&hide_border=true&include_all_commits=true&count_private=true)<br/>
-![](https://github-readme-streak-stats.herokuapp.com/?user=Mel77E&theme=dark&hide_border=true)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Mel77E&theme=dark&hide_border=true&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=Mel77E&icon=0&color=0)](https://visitcount.itsvg.in)
+#### Current Work
+Building practical, reproducible automation and simulation prototypes—covering hybrid fluid/discrete production modeling, OEE bottleneck analysis, and industrial data pipelines.
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
