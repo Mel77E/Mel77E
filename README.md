@@ -1,14 +1,15 @@
-### Industrial Automation, IIoT & Process Simulation
+## Process Digitalization, Industrial Automation & OT-IT Integration
 
-Engineer working at the intersection of industrial automation, process systems, and data-driven monitoring. With an academic background spanning chemical engineering, nano engineering, and digitalization & automation, I focus on bridging physical production processes with PLC control, industrial communication, and simulation.
+Process and automation engineer with a background in industrial manufacturing, R&D scale-up, and OT-IT integration. I focus on connecting physical production processes and shop-floor systems to structured data pipelines, simulation models, and machine learning.
 
-#### Core Focus Areas
-- **PLC & Industrial Communication:** Beckhoff TwinCAT (Structured Text), OPC UA, MQTT
-- **Simulation & Modeling:** Siemens Tecnomatix Plant Simulation (SimTalk), process & material flow modeling
-- **Data & Monitoring:** Python (Pandas, NumPy, Scikit-learn, Matplotlib), OEE analysis, anomaly detection & predictive maintenance
-- **Programming & Databases:** Python, C/C++, SQL (MySQL, MS SQL Server)
+### Core Focus Areas
+- **PLC & Industrial Communication:** Beckhoff TwinCAT 3 (Structured Text), OPC UA, MQTT
+- **Simulation & Modeling:** Siemens Tecnomatix Plant Simulation (SimTalk), process and material flow modeling
+- **Data Pipelines & ML:** Python (FastAPI, Pydantic, Pandas, NumPy, Scikit-learn), anomaly detection, predictive maintenance, industrial document extraction
+- **Programming & Tools:** Python, SQL, MATLAB, Git & GitLab CI/CD
 
-#### Current Work
-Building practical, reproducible automation and simulation prototypes—covering hybrid fluid/discrete production modeling, OEE bottleneck analysis, and industrial data pipelines.
+### Current Work
+- Developing an OPC UA-to-cloud Structural Health Monitoring system with ML for predictive maintenance.
+- Building reproducible engineering prototypes covering hybrid industrial data pipelines (EU DPP), production bottleneck simulation, and automated quality monitoring.
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
