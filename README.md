@@ -13,6 +13,7 @@ Chemical & Process Engineer with hands-on expertise in nanotechnology, polymer/s
 * **Measurable & Reproducible:** Every reference architecture ships with automated test/eval suites, explicit pass/fail criteria, and zero-cost offline reproducibility.
 
 ---
+
 ## System Architecture Map (OT-to-AI)
 
 ```mermaid
@@ -25,29 +26,24 @@ flowchart TB
 
     subgraph CORE["2. Deterministic Engineering & Control Core"]
         K["kuka-krl-digital-twin-bridge<br/>KRL-to-IR v1.0 & MQTT / Node-RED"]
-        N["nodered-robotics-kpi-pipeline<br/>MySQL → Node-RED → Exception QA"]
-        S["process-batch-spc-guard (L1–L2)<br/>Safety Interlocks, SPC & CO₂ Delta"]
+        N["nodered-robotics-kpi-pipeline<br/>MySQL -> Node-RED -> Exception QA"]
+        S["process-batch-spc-guard (L1-L2)<br/>Safety Interlocks, SPC & CO2 Delta"]
         T["industrial-tds-extractor (Core)<br/>Deterministic Parser & Pydantic"]
     end
 
     subgraph AI["3. Bounded AI, Compliance & Human-in-the-Loop"]
         DT["Digital Twin Sync & Audited OEE KPIs"]
-        AG["Read-Only HITL Triage Agent<br/>(control_write_permitted = False)"]
-        DPP["Field-Level LLM Fallback & FinOps<br/>→ EU Digital Product Passport (DPP)"]
+        AG["Read-Only HITL Triage Agent<br/>control_write_permitted = False"]
+        DPP["Field-Level LLM Fallback & FinOps<br/>EU Digital Product Passport (DPP)"]
     end
 
     R --> K --> DT
     R --> N --> DT
     P --> S --> AG
     D --> T --> DPP
+```
 
-    style OT fill:none,stroke:#6b7280,stroke-width:1.5px,stroke-dasharray: 4 4
-    style CORE fill:none,stroke:#2563eb,stroke-width:2px
-    style AI fill:none,stroke:#0d9488,stroke-width:2px
-
-
-
-
+---
 
 ## Selected Reference Architectures
 
@@ -56,7 +52,7 @@ flowchart TB
 | **[`process-batch-spc-guard`](https://github.com/Mel77E/process-batch-spc-guard)** | Process Engineering & Industrial AI | 3-layer deterministic safety interlocks, phase-aware SPC & energy/CO₂ drift monitor, and strictly read-only HITL triage agent (with abstention evals) for a synthetic sol-gel curing unit. | Python, FastAPI, Pydantic, Pytest |
 | **[`industrial-tds-extractor`](https://github.com/Mel77E/industrial-tds-extractor)** | EU DPP & Document AI | Deterministic-first hybrid extraction for EN/DE EU Digital Product Passport (DPP) datasheets with field-level LLM fallback, FinOps cost telemetry, and 3-tier benchmarks. | Python, FastAPI, Pydantic, CI |
 | **[`kuka-krl-digital-twin-bridge`](https://github.com/Mel77E/kuka-krl-digital-twin-bridge)** | Industrial Robotics & OT/IT | Fault-tolerant ("No Crash") KUKA KRL-to-IR v1.0 parser and bi-directional MQTT / Node-RED Digital Twin bridge with automated CI validation. | Node.js, JavaScript, MQTT, Node-RED |
-| **[`nodered-robotics-kpi-pipeline`](https://github.com/Mel77E/nodered-robotics-kpi-pipeline)** | Manufacturing Analytics & OEE | Automated `MySQL → Node-RED → Exception-Based QA → Multi-Sheet Excel` pipeline for industrial robotics KPI curation, audit logging, and CI-verified validation. | Python, Node-RED, MySQL, CI |
+| **[`nodered-robotics-kpi-pipeline`](https://github.com/Mel77E/nodered-robotics-kpi-pipeline)** | Manufacturing Analytics & OEE | Automated `MySQL -> Node-RED -> Exception-Based QA -> Multi-Sheet Excel` pipeline for industrial robotics KPI curation, audit logging, and CI-verified validation. | Python, Node-RED, MySQL, CI |
 
 ---
 
@@ -69,5 +65,6 @@ flowchart TB
 ---
 
 > **Clean-Room & IP Notice:** All public repositories in this profile are built from scratch using 100% synthetic datasets and reference implementations. No proprietary plant, customer, or employer data is included.
+
 
 <!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
