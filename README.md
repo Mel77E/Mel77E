@@ -13,6 +13,41 @@ Chemical & Process Engineer with hands-on expertise in nanotechnology, polymer/s
 * **Measurable & Reproducible:** Every reference architecture ships with automated test/eval suites, explicit pass/fail criteria, and zero-cost offline reproducibility.
 
 ---
+## System Architecture Map (OT-to-AI)
+
+```mermaid
+flowchart TB
+    subgraph OT["1. Shop-Floor OT & Physical Domain"]
+        R["KUKA Robotics & PLC Logic"]
+        P["Sol-Gel / Polymer Thermal Curing"]
+        D["EN/DE Chemical & Polymer TDS"]
+    end
+
+    subgraph CORE["2. Deterministic Engineering & Control Core"]
+        K["kuka-krl-digital-twin-bridge<br/>KRL-to-IR v1.0 & MQTT / Node-RED"]
+        N["nodered-robotics-kpi-pipeline<br/>MySQL → Node-RED → Exception QA"]
+        S["process-batch-spc-guard (L1–L2)<br/>Safety Interlocks, SPC & CO₂ Delta"]
+        T["industrial-tds-extractor (Core)<br/>Deterministic Parser & Pydantic"]
+    end
+
+    subgraph AI["3. Bounded AI, Compliance & Human-in-the-Loop"]
+        DT["Digital Twin Sync & Audited OEE KPIs"]
+        AG["Read-Only HITL Triage Agent<br/>(control_write_permitted = False)"]
+        DPP["Field-Level LLM Fallback & FinOps<br/>→ EU Digital Product Passport (DPP)"]
+    end
+
+    R --> K --> DT
+    R --> N --> DT
+    P --> S --> AG
+    D --> T --> DPP
+
+    style OT fill:none,stroke:#6b7280,stroke-width:1.5px,stroke-dasharray: 4 4
+    style CORE fill:none,stroke:#2563eb,stroke-width:2px
+    style AI fill:none,stroke:#0d9488,stroke-width:2px
+
+
+
+
 
 ## Selected Reference Architectures
 
